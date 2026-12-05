@@ -6,6 +6,14 @@ The badge DOI resolves to the latest archived release. Earlier versions retain t
 
 Original project software and associated documentation are available under the [MIT license](LICENSE). Bundled third-party libraries and assets retain their respective notices and terms.
 
+<!-- readme-navigation:start -->
+**On this page**
+
+- **Scope** · [Implemented system](#implemented-system) · [Current documentation](#current-documentation)
+- **Getting started** · [Installation](#installation) · [Run](#run)
+- **Evidence and limitations** · [Monitoring and sensor provenance](#monitoring-and-sensor-provenance) · [Engineering status](#engineering-status)
+<!-- readme-navigation:end -->
+
 ## Release 0.1.3
 
 Install the simulator with the web monitor and HyRAM support:
